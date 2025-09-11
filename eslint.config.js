@@ -1,6 +1,5 @@
 // eslint.config.cjs
 
-// import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
 import eslintPluginSvelte from 'eslint-plugin-svelte'
 import js from '@eslint/js'
 import svelteParser from 'svelte-eslint-parser'
@@ -35,6 +34,16 @@ export default [
     },
   },
   {
+    files: ['**/*.ts'],   // 👈 agregado
+    languageOptions: {
+      parser: tsParser,
+      parserOptions: {
+        ecmaVersion: 'latest',
+        sourceType: 'module',
+      },
+    },
+  },
+  {
     files: ['**/*.svelte'],
     languageOptions: {
       parser: svelteParser,
@@ -47,6 +56,7 @@ export default [
       'svelte/no-at-debug-tags': 'error',
       'svelte/no-reactive-functions': 'error',
       'svelte/no-reactive-literals': 'error',
+      'svelte/require-each-key': 'off',
       '@/semi': ['error', 'never'],
       '@/quotes': ['warn', 'single'],
       '@/indent': ['warn', 2],

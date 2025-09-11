@@ -24,6 +24,8 @@
 		"@testing-library/svelte": "^5.2.6",
 		"@testing-library/user-event": "^14.5.2",
 		"@types/eslint": "^9.6.1",
+		"@typescript-eslint/eslint-plugin": "^8.43.0",
+		"@typescript-eslint/parser": "^8.43.0",
 		"@vitest/coverage-v8": "^3.2.4",
 		"eslint": "^9.7.0",
 		"eslint-config-prettier": "^10.1.8",
@@ -37,7 +39,7 @@
 		"vitest": "^3.2.4"
 	},
 	"dependencies": {
-		"svelte": "^5.0.0",
-		"dayjs": "^1.11.13"
+		"dayjs": "^1.11.13",
+		"svelte": "^5.0.0"
 	}
 }
